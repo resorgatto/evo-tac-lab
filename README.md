@@ -1,36 +1,36 @@
-# EvoTac Lab - Jogo da Velha com Algoritmo Genetico
+# EvoTac Lab - Jogo da Velha com Algoritmo Genético
 
-> Projeto academico de Inteligencia Artificial e Computacao Evolutiva
-> Implementado em Python com interface desktop em Tkinter e visualizacao com Matplotlib
+> Projeto acadêmico de Inteligência Artificial e Computação Evolutiva.
+> Implementado em Python, com interface desktop em Tkinter e visualização com Matplotlib.
 
-## Visao Geral
+## Visão Geral
 
-Este projeto implementa um sistema completo de **jogo da velha com agentes inteligentes**, incluindo um **agente genetico** que aprende a jogar por evolucao. Em vez de depender apenas de regras fixas, o comportamento do agente pode emergir de um processo evolutivo baseado em:
+Este projeto implementa um sistema completo de **jogo da velha com agentes inteligentes**, incluindo um **agente genético** que aprende a jogar por evolução. Em vez de depender apenas de regras fixas, o comportamento do agente pode emergir de um processo evolutivo baseado em:
 
-- selecao por torneio
+- seleção por torneio
 - crossover
-- mutacao
+- mutação
 - elitismo
 
-O resultado e um ambiente pratico para:
+O resultado é um ambiente prático para:
 
-- jogar contra a maquina
+- jogar contra a máquina
 - comparar diferentes tipos de agentes
-- acompanhar a evolucao do fitness ao longo das geracoes
-- gerar graficos para analise experimental
+- acompanhar a evolução do fitness ao longo das gerações
+- gerar gráficos para análise experimental
 
-## O que o projeto entrega
+## O Que o Projeto Entrega
 
 - Motor completo do jogo da velha
-- Tres agentes implementados:
+- Três agentes implementados:
   - `AgenteAleatorio`
   - `AgenteHeuristico`
   - `AgenteGenetico`
-- Algoritmo genetico com 4 estrategias de crossover
-- Interface grafica com abas para jogar, evoluir e executar torneio
-- Script de smoke test para validacao rapida
-- Script para geracao automatica dos graficos do experimento
-- Estrutura de projeto organizada para repositorio
+- Algoritmo genético com 4 estratégias de crossover
+- Interface gráfica com abas para jogar, evoluir e executar torneio
+- Script de smoke test para validação rápida
+- Script para geração automática dos gráficos do experimento
+- Estrutura de projeto organizada para repositório
 
 ## Estrutura do Projeto
 
@@ -62,54 +62,54 @@ O resultado e um ambiente pratico para:
 
 ### `src/evotac/game.py`
 
-Contem a logica central do jogo:
+Contém a lógica central do jogo:
 
-- criacao do tabuleiro
-- validacao de jogadas
-- aplicacao de movimentos
-- deteccao de vencedor
+- criação do tabuleiro
+- validação de jogadas
+- aplicação de movimentos
+- detecção de vencedor
 
 ### `src/evotac/agents.py`
 
-Define os tres perfis de jogador:
+Define os três perfis de jogador:
 
-- `AgenteAleatorio`: escolhe qualquer casa valida
-- `AgenteHeuristico`: usa regras classicas como vencer, bloquear, centro e cantos
+- `AgenteAleatorio`: escolhe qualquer casa válida
+- `AgenteHeuristico`: usa regras clássicas, como vencer, bloquear, centro e cantos
 - `AgenteGenetico`: avalia cada jogada com base em um cromossomo de pesos
 
 ### `src/evotac/genetic_algorithm.py`
 
 Implementa o processo evolutivo:
 
-- avaliacao de fitness
-- selecao por torneio
-- mutacao
+- avaliação de fitness
+- seleção por torneio
+- mutação
 - elitismo
 - crossovers:
-  - ponto unico
+  - ponto único
   - dois pontos
   - uniforme
-  - aritmetico
+  - aritmético
 
 ### `src/evotac/ui.py`
 
-Interface desktop com tres fluxos principais:
+Interface desktop com três fluxos principais:
 
-- Jogar contra a maquina
-- Evoluir o agente genetico em tempo real
-- Rodar torneio entre agentes
+- jogar contra a máquina
+- evoluir o agente genético em tempo real
+- rodar torneio entre agentes
 
 ### `scripts/smoke_test.py`
 
-Executa um teste rapido para confirmar que:
+Executa um teste rápido para confirmar que:
 
 - os agentes jogam corretamente
-- o algoritmo genetico evolui sem quebrar
+- o algoritmo genético evolui sem quebrar
 - o torneio finaliza com placar
 
 ### `scripts/generate_charts.py`
 
-Gera automaticamente os graficos do experimento em `assets/charts/`.
+Gera automaticamente os gráficos do experimento em `assets/charts/`.
 
 ## Requisitos
 
@@ -117,7 +117,7 @@ Gera automaticamente os graficos do experimento em `assets/charts/`.
 - Tkinter
 - Matplotlib
 
-Instalacao da dependencia externa:
+Instalação da dependência externa:
 
 ```bash
 pip install -r requirements.txt
@@ -125,16 +125,16 @@ pip install -r requirements.txt
 
 ## Como Executar
 
-### 1. Rodar a interface grafica
+### 1. Rodar a interface gráfica
 
 ```bash
 python main.py
 ```
 
-Essa e a melhor forma de explorar o projeto, porque permite:
+Essa é a melhor forma de explorar o projeto, porque permite:
 
 - jogar manualmente contra o agente
-- treinar o agente genetico
+- treinar o agente genético
 - comparar o desempenho dos agentes
 
 ### 2. Rodar o smoke test
@@ -143,9 +143,9 @@ Essa e a melhor forma de explorar o projeto, porque permite:
 python scripts/smoke_test.py
 ```
 
-Esse script serve para uma verificacao rapida do sistema inteiro no terminal.
+Esse script serve para uma verificação rápida do sistema inteiro no terminal.
 
-### 3. Gerar os graficos do experimento
+### 3. Gerar os gráficos do experimento
 
 ```bash
 python scripts/generate_charts.py
@@ -159,62 +159,62 @@ Os arquivos gerados ficam em:
 
 ## Fluxo Recomendado de Uso
 
-Se voce quer validar o projeto de ponta a ponta, a sequencia recomendada e:
+Se você quiser validar o projeto de ponta a ponta, a sequência recomendada é:
 
 1. Executar `python scripts/smoke_test.py`
 2. Executar `python main.py`
-3. Treinar o agente na aba de evolucao
+3. Treinar o agente na aba de evolução
 4. Jogar contra o agente treinado
 5. Rodar o torneio final
-6. Gerar os graficos com `python scripts/generate_charts.py`
+6. Gerar os gráficos com `python scripts/generate_charts.py`
 
-## Como o Agente Genetico Decide
+## Como o Agente Genético Decide
 
-O `AgenteGenetico` usa um cromossomo com pesos que influenciam a avaliacao de cada jogada. Entre os criterios avaliados estao:
+O `AgenteGenetico` usa um cromossomo com pesos que influenciam a avaliação de cada jogada. Entre os critérios avaliados, estão:
 
 - vencer imediatamente
-- bloquear vitoria adversaria
+- bloquear vitória adversária
 - ocupar o centro
 - ocupar cantos
 - ocupar laterais
 - criar fork
-- bloquear fork adversario
-- reforcar alinhamentos proprios
-- evitar linhas ja dominadas pelo adversario
+- bloquear fork adversário
+- reforçar alinhamentos próprios
+- evitar linhas já dominadas pelo adversário
 
-Esses pesos sao ajustados indiretamente pelo algoritmo genetico ao longo das geracoes.
+Esses pesos são ajustados indiretamente pelo algoritmo genético ao longo das gerações.
 
-## O que os Graficos Mostram
+## O Que os Gráficos Mostram
 
 ### `grafico_evolucao.png`
 
-Mostra a evolucao do fitness ao longo das geracoes, incluindo:
+Mostra a evolução do fitness ao longo das gerações, incluindo:
 
-- melhor individuo
-- media da populacao
+- melhor indivíduo
+- média da população
 - faixa entre pior e melhor fitness
 
 ### `grafico_comparacao_crossover.png`
 
-Compara o desempenho medio das diferentes estrategias de crossover ao longo do treinamento.
+Compara o desempenho médio das diferentes estratégias de crossover ao longo do treinamento.
 
 ### `grafico_torneio.png`
 
-Resume o desempenho final dos agentes em numero de:
+Resume o desempenho final dos agentes em número de:
 
-- vitorias
+- vitórias
 - empates
 - derrotas
 
 ## Casos de Uso
 
-Este repositorio e util para:
+Este repositório é útil para:
 
-- demonstracao academica de computacao evolutiva
-- estudo de heuristicas em jogos simples
-- comparacao entre agentes fixos e agentes aprendidos
+- demonstração acadêmica de computação evolutiva
+- estudo de heurísticas em jogos simples
+- comparação entre agentes fixos e agentes aprendidos
 - base para expandir para outros jogos de tabuleiro
 
-## Licenca
+## Licença
 
-Este projeto esta sob a licenca MIT. Consulte o arquivo [LICENSE](LICENSE).
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).
